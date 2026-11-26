@@ -1,0 +1,322 @@
+{
+  "left": [
+    {
+      "id": "L0",
+      "region": "N",
+      "lot": "hot",
+      "day": 3,
+      "units": 1
+    },
+    {
+      "id": "L1",
+      "region": "N",
+      "lot": "hot",
+      "day": 4,
+      "units": 2
+    },
+    {
+      "id": "L2",
+      "region": "N",
+      "lot": "hot",
+      "day": 5,
+      "units": 3
+    },
+    {
+      "id": "L3",
+      "region": "N",
+      "lot": "hot",
+      "day": 6,
+      "units": 4
+    },
+    {
+      "id": "L4",
+      "region": "N",
+      "lot": "hot",
+      "day": 7,
+      "units": 5
+    },
+    {
+      "id": "L5",
+      "region": "N",
+      "lot": "hot",
+      "day": 3,
+      "units": 6
+    },
+    {
+      "id": "L6",
+      "region": "N",
+      "lot": "hot",
+      "day": 4,
+      "units": 7
+    },
+    {
+      "id": "L7",
+      "region": "N",
+      "lot": "hot",
+      "day": 5,
+      "units": 8
+    },
+    {
+      "id": "L8",
+      "region": "N",
+      "lot": "hot",
+      "day": 6,
+      "units": 9
+    },
+    {
+      "id": "L9",
+      "region": "N",
+      "lot": "hot",
+      "day": 7,
+      "units": 10
+    },
+    {
+      "id": "L10",
+      "region": "N",
+      "lot": "hot",
+      "day": 3,
+      "units": 11
+    },
+    {
+      "id": "L11",
+      "region": "N",
+      "lot": "hot",
+      "day": 4,
+      "units": 12
+    },
+    {
+      "id": "L12",
+      "region": "N",
+      "lot": "hot",
+      "day": 5,
+      "units": 13
+    },
+    {
+      "id": "L13",
+      "region": "N",
+      "lot": "hot",
+      "day": 6,
+      "units": 14
+    },
+    {
+      "id": "L14",
+      "region": "N",
+      "lot": "hot",
+      "day": 7,
+      "units": 15
+    },
+    {
+      "id": "L15",
+      "region": "N",
+      "lot": "hot",
+      "day": 3,
+      "units": 16
+    },
+    {
+      "id": "L16",
+      "region": "N",
+      "lot": "hot",
+      "day": 4,
+      "units": 17
+    },
+    {
+      "id": "L17",
+      "region": "N",
+      "lot": "hot",
+      "day": 5,
+      "units": 18
+    },
+    {
+      "id": "LU",
+      "region": "N",
+      "lot": null,
+      "day": 4,
+      "units": 9
+    },
+    {
+      "id": "LL",
+      "region": "S",
+      "lot": "cold",
+      "day": 2,
+      "units": 3
+    }
+  ],
+  "right": [
+    {
+      "id": "R0",
+      "region": "N",
+      "lot": "hot",
+      "day": 3,
+      "grade": "review"
+    },
+    {
+      "id": "R1",
+      "region": "N",
+      "lot": "hot",
+      "day": 4,
+      "grade": "pass"
+    },
+    {
+      "id": "R2",
+      "region": "N",
+      "lot": "hot",
+      "day": 5,
+      "grade": "review"
+    },
+    {
+      "id": "R3",
+      "region": "N",
+      "lot": "hot",
+      "day": 6,
+      "grade": "pass"
+    },
+    {
+      "id": "R4",
+      "region": "N",
+      "lot": "hot",
+      "day": 7,
+      "grade": "review"
+    },
+    {
+      "id": "R5",
+      "region": "N",
+      "lot": "hot",
+      "day": 3,
+      "grade": "pass"
+    },
+    {
+      "id": "R6",
+      "region": "N",
+      "lot": "hot",
+      "day": 4,
+      "grade": "review"
+    },
+    {
+      "id": "R7",
+      "region": "N",
+      "lot": "hot",
+      "day": 5,
+      "grade": "pass"
+    },
+    {
+      "id": "R8",
+      "region": "N",
+      "lot": "hot",
+      "day": 6,
+      "grade": "review"
+    },
+    {
+      "id": "R9",
+      "region": "N",
+      "lot": "hot",
+      "day": 7,
+      "grade": "pass"
+    },
+    {
+      "id": "R10",
+      "region": "N",
+      "lot": "hot",
+      "day": 3,
+      "grade": "review"
+    },
+    {
+      "id": "R11",
+      "region": "N",
+      "lot": "hot",
+      "day": 4,
+      "grade": "pass"
+    },
+    {
+      "id": "R12",
+      "region": "N",
+      "lot": "hot",
+      "day": 5,
+      "grade": "review"
+    },
+    {
+      "id": "R13",
+      "region": "N",
+      "lot": "hot",
+      "day": 6,
+      "grade": "pass"
+    },
+    {
+      "id": "R14",
+      "region": "N",
+      "lot": "hot",
+      "day": 7,
+      "grade": "review"
+    },
+    {
+      "id": "R15",
+      "region": "N",
+      "lot": "hot",
+      "day": 3,
+      "grade": "pass"
+    },
+    {
+      "id": "R16",
+      "region": "N",
+      "lot": "hot",
+      "day": 4,
+      "grade": "review"
+    },
+    {
+      "id": "R17",
+      "region": "N",
+      "lot": "hot",
+      "day": 5,
+      "grade": "pass"
+    },
+    {
+      "id": "R18",
+      "region": "N",
+      "lot": "hot",
+      "day": 6,
+      "grade": "review"
+    },
+    {
+      "id": "R19",
+      "region": "N",
+      "lot": "hot",
+      "day": 7,
+      "grade": "pass"
+    },
+    {
+      "id": "R20",
+      "region": "N",
+      "lot": "hot",
+      "day": 3,
+      "grade": "review"
+    },
+    {
+      "id": "RU",
+      "region": "N",
+      "lot": null,
+      "day": 4,
+      "grade": "unmatched"
+    },
+    {
+      "id": "RR",
+      "region": "N",
+      "lot": "cold",
+      "day": 15,
+      "grade": "pass"
+    }
+  ],
+  "position": 4,
+  "limits": {
+    "memory": 768,
+    "temp": 8192
+  },
+  "stats": {
+    "hot": {
+      "left": 3,
+      "right": 2
+    },
+    "cold": {
+      "left": 1,
+      "right": 1
+    }
+  }
+}

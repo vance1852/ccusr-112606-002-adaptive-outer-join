@@ -1,0 +1,8 @@
+{"at": 1, "kind": "query", "id": "J1", "mode": "full", "left_region": "N", "in_dates": 1}
+{"at": 2, "kind": "deliver_next", "id": "J1", "max_rows": 20}
+{"at": 3, "kind": "source_commit", "position": 5, "side": "right", "row": {"id": "Rlate", "region": "N", "lot": "hot", "day": 3, "grade": "pass"}}
+{"at": 4, "kind": "temp_limit", "value": 4096}
+{"at": 5, "kind": "deliver_next", "id": "J1", "max_rows": 37}
+{"at": 6, "kind": "deliver_all", "id": "J1"}
+{"at": 7, "kind": "query", "id": "J2", "mode": "inner", "left_region": "N", "in_dates": 1}
+{"at": 8, "kind": "deliver_all", "id": "J2"}

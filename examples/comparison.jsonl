@@ -1,0 +1,6 @@
+{"at": 1, "kind": "query", "id": "J0", "mode": "left", "left_region": "S", "in_dates": 2}
+{"at": 2, "kind": "deliver_all", "id": "J0"}
+{"at": 3, "kind": "query", "id": "J3", "mode": "full", "left_region": "N", "in_dates": 0}
+{"at": 4, "kind": "deliver_next", "id": "J3", "max_rows": 7}
+{"at": 5, "kind": "temp_limit", "value": 0}
+{"at": 6, "kind": "cancel", "id": "J3"}
